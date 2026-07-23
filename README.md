@@ -124,7 +124,7 @@ CLI don't need to change.
 
 ## License
 
-GIT
+MIT
 
 ## Author
 
